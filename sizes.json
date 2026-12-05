@@ -1,0 +1,24 @@
+{
+  "updated": "2026-12-05",
+  "source": "https://mdnexa.online/tools/app-assets/",
+  "playStore": {
+    "appIcon": { "width": 512, "height": 512, "format": "32-bit PNG, sRGB", "alpha": true, "maxBytes": 1048576, "note": "full square, Play applies its own mask and shadow" },
+    "featureGraphic": { "width": 1024, "height": 500, "format": "JPEG or 24-bit PNG", "alpha": false },
+    "phoneScreenshot": { "minCount": 2, "maxCount": 8, "minSide": 320, "maxSide": 3840, "format": "JPEG or 24-bit PNG", "alpha": false, "maxBytes": 8388608 }
+  },
+  "launcherMipmaps": [
+    { "folder": "mipmap-mdpi", "size": 48, "scale": 1 },
+    { "folder": "mipmap-hdpi", "size": 72, "scale": 1.5 },
+    { "folder": "mipmap-xhdpi", "size": 96, "scale": 2 },
+    { "folder": "mipmap-xxhdpi", "size": 144, "scale": 3 },
+    { "folder": "mipmap-xxxhdpi", "size": 192, "scale": 4 }
+  ],
+  "adaptiveIcon": { "canvasDp": 108, "safeZoneDp": 72, "foregroundDpRange": [108, 432], "safeZonePxRange": [108, 288] },
+  "web": [
+    { "file": "favicon.ico", "sizes": [16, 32, 48] },
+    { "file": "apple-touch-icon.png", "size": 180, "alpha": false },
+    { "file": "icon-192.png", "size": 192 },
+    { "file": "icon-512.png", "size": 512 },
+    { "file": "maskable-512.png", "size": 512, "safeZoneRatio": 0.8 }
+  ]
+}
